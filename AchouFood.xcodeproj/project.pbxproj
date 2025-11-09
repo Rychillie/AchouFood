@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		895CEBA62EC0400E00FBD091 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 895CEBA52EC0400E00FBD091 /* SnapKit */; };
+		895CEBAB2EC040A000FBD091 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 895CEBAA2EC040A000FBD091 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		89FE652C2EC0355900992AF9 /* AchouFood.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AchouFood.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				895CEBAB2EC040A000FBD091 /* Kingfisher in Frameworks */,
+				895CEBA62EC0400E00FBD091 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +85,8 @@
 			);
 			name = AchouFood;
 			packageProductDependencies = (
+				895CEBA52EC0400E00FBD091 /* SnapKit */,
+				895CEBAA2EC040A000FBD091 /* Kingfisher */,
 			);
 			productName = AchouFood;
 			productReference = 89FE652C2EC0355900992AF9 /* AchouFood.app */;
@@ -107,6 +116,10 @@
 			);
 			mainGroup = 89FE65232EC0355900992AF9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				895CEBA42EC0400E00FBD091 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				895CEBA92EC040A000FBD091 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 89FE652D2EC0355900992AF9 /* Products */;
 			projectDirPath = "";
@@ -345,6 +358,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		895CEBA42EC0400E00FBD091 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		895CEBA92EC040A000FBD091 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		895CEBA52EC0400E00FBD091 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 895CEBA42EC0400E00FBD091 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		895CEBAA2EC040A000FBD091 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 895CEBA92EC040A000FBD091 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 89FE65242EC0355900992AF9 /* Project object */;
 }
